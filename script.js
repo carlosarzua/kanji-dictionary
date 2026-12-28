@@ -14405,15 +14405,14 @@ const phoneticRadicalDatabase =
             regular: [
                 { kanji: "紋", reading: "モン" }
             ],
-            modified: [
-                { kanji: "蚊", reading: "ブン" }
-            ],
+            modified: [],
             exception: [
                 { kanji: "閔", reading: "ビン" },
                 { kanji: "憫", reading: "ビン" },
                 { kanji: "吝", reading: "リン" },
                 { kanji: "虔", reading: "ケン" },
-                { kanji: "紊", reading: "ビン or ブン" }
+                { kanji: "紊", reading: "ビン or ブン" },
+                { kanji: "蚊", reading: "ブン" }
             ],
             doublereading: [
                 { kanji: "文", reading: "ブン" }
