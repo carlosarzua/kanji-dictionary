@@ -1,4 +1,7 @@
 
+// Phonetic radical database (c) 2025-2026 Carlos Ramos Fuentes. Licensed CC BY-NC 4.0
+// (https://creativecommons.org/licenses/by-nc/4.0/): non-commercial use only, with credit.
+// Commercial licences: carlosarzua@usal.es. The rest of this file is MIT. See LICENSE.
 const phoneticRadicalDatabase =
 {
     "化": {
@@ -1413,6 +1416,7 @@ const phoneticRadicalDatabase =
                 { kanji: "訖", reading: "キツ" }
             ],
             exception: [
+                { kanji: "礼", reading: "レイ" },
                 { kanji: "糺", reading: "キュウ" }
             ],
             doublereading: []

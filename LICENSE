@@ -1,6 +1,49 @@
-MIT License
+Licensing for Radical (kanji-dictionary)
 
-Copyright (c) 2025 carlosarzua
+Copyright (c) 2025-2026 Carlos Ramos Fuentes. All rights not granted below
+are reserved.
+
+This repository holds three kinds of material, each under its own licence.
+
+
+1. The phonetic radical database: CC BY-NC 4.0
+
+The phonetic radical database (the phoneticRadicalDatabase object in
+script.js: the phonetic radicals, the kanji grouped under each of them, their
+readings, their classification as regular, modified, exception or double
+reading, and the notes linking radicals to each other) is an original work by
+Carlos Ramos Fuentes. It is licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0):
+https://creativecommons.org/licenses/by-nc/4.0/
+
+You may share and adapt it for non-commercial purposes, such as research and
+teaching, as long as you credit it:
+
+  Ramos Fuentes, Carlos. Radical Phonetic Radical Database.
+  https://carlosarzua.github.io/kanji-dictionary/
+
+Any commercial use, for example in an app, website, book, course or other
+product that is sold or carries advertising, needs a separate written
+licence. To ask for one, write to carlosarzua@usal.es.
+
+
+2. Data from other projects
+
+readings.js and meaningrads.js include data from KANJIDIC, and the vocabulary
+shown on the site comes from JMdict. Both belong to the Electronic Dictionary
+Research and Development Group (EDRDG) and are used under the Creative
+Commons Attribution-ShareAlike 4.0 licence
+(https://www.edrdg.org/edrdg/licence.html). The sample sentences come from
+the Tatoeba project (https://tatoeba.org), licensed CC BY 2.0 FR. This
+material stays under its original licence and is not covered by section 1.
+
+
+3. The code: MIT
+
+The source code (index.html, styles.css, and the code in script.js other
+than the phonetic radical database) is licensed under the MIT licence:
+
+Copyright (c) 2025-2026 Carlos Ramos Fuentes
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
