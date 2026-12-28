@@ -3791,7 +3791,8 @@ const meaningRadicalDatabase = {
             "獨",
             "獰",
             "獵",
-            "獺"
+            "獺",
+            "狊"
         ]
     },
     "一": {

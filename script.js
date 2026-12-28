@@ -2451,11 +2451,10 @@ const phoneticRadicalDatabase =
                 { kanji: "纐", reading: "コウ" }
             ],
             modified: [
-                { kanji: "較", reading: "カク" }
-            ],
-            exception: [
+                { kanji: "較", reading: "カク" },
                 { kanji: "駮", reading: "カク or ハク" }
             ],
+            exception: [],
             doublereading: [
                 { kanji: "佼", reading: "キョウ" },
                 { kanji: "咬", reading: "ヨウ" },
@@ -7244,11 +7243,10 @@ const phoneticRadicalDatabase =
                 { kanji: "紗", reading: "サ or シャ" },
                 { kanji: "娑", reading: "サ or シャ" },
                 { kanji: "莎", reading: "サ or シャ" },
-                { kanji: "渺", reading: "ビョウ" },
                 { kanji: "裟", reading: "サ or シャ" },
                 { kanji: "緲", reading: "ビョウ or ミョウ" },
-                { kanji: "隲", reading: "チョク or シツ" },
-                { kanji: "鯊", reading: "サ or シャ" }
+                { kanji: "鯊", reading: "サ or シャ" },
+                { kanji: "雀", reading: "ジャク or ジャン or サク or シャク" }
             ],
             exception: [
                 { kanji: "砂", reading: "サ" },
@@ -7257,9 +7255,10 @@ const phoneticRadicalDatabase =
                 { kanji: "陟", reading: "チョク" },
                 { kanji: "騭", reading: "チョク" },
                 { kanji: "捗", reading: "チョク" },
-                { kanji: "雀", reading: "ジャク or ジャン or サク or シャク" },
                 { kanji: "隙", reading: "ゲキ or キャク or ケキ" },
-                { kanji: "蘋", reading: "ヒン" }
+                { kanji: "蘋", reading: "ヒン" },
+                { kanji: "渺", reading: "ビョウ" },
+                { kanji: "隲", reading: "チョク or シツ" }
             ],
             doublereading: [
                 { kanji: "杪", reading: "ビョウ" },
@@ -9712,16 +9711,16 @@ const phoneticRadicalDatabase =
                 { kanji: "勘", reading: "カン" }
             ],
             modified: [
-                { kanji: "湛", reading: "タン or チン or ジン or セン" },
-                { kanji: "碪", reading: "チン" },
-                { kanji: "鍖", reading: "チン" }
+                { kanji: "湛", reading: "タン or チン or ジン or セン" }
             ],
             exception: [
                 { kanji: "甚", reading: "ジン" },
                 { kanji: "斟", reading: "シン" },
                 { kanji: "尠", reading: "セン or セウ" },
                 { kanji: "椹", reading: "ジン or チン or シン" },
-                { kanji: "糂", reading: "ジン" }
+                { kanji: "糂", reading: "ジン" },
+                { kanji: "碪", reading: "チン" },
+                { kanji: "鍖", reading: "チン" }
             ],
             doublereading: [
                 { kanji: "堪", reading: "タン" },
@@ -10474,15 +10473,15 @@ const phoneticRadicalDatabase =
             ],
             modified: [
                 { kanji: "影", reading: "エイ" },
-                { kanji: "鯨", reading: "ゲイ" },
-                { kanji: "鍄", reading: "キョウ or リョウ" }
+                { kanji: "鯨", reading: "ゲイ" }
             ],
             exception: [
                 { kanji: "涼", reading: "リョウ" },
                 { kanji: "凉", reading: "リョウ" },
                 { kanji: "掠", reading: "リャク or リョウ" },
                 { kanji: "椋", reading: "リョウ" },
-                { kanji: "諒", reading: "リョウ" }
+                { kanji: "諒", reading: "リョウ" },
+                { kanji: "鍄", reading: "キョウ or リョウ" }
             ],
             doublereading: [
                 { kanji: "京", reading: "キョウ" },
@@ -10504,10 +10503,10 @@ const phoneticRadicalDatabase =
                 { kanji: "系", reading: "ケイ" },
                 { kanji: "係", reading: "ケイ" }
             ],
-            modified: [],
-            exception: [
+            modified: [
                 { kanji: "鯀", reading: "コン" }
             ],
+            exception: [],
             doublereading: []
         },
         notes: {
@@ -11652,7 +11651,7 @@ const phoneticRadicalDatabase =
                 { kanji: "樅", reading: "ショウ" }
             ],
             doublereading: [
-                { kanji: "從", reading: "ショ or ジュ" }
+                { kanji: "從", reading: "ショウ or ジュ" }
             ]
         },
         notes: {
@@ -11766,7 +11765,7 @@ const phoneticRadicalDatabase =
             ],
             modified: [
                 { kanji: "余", reading: "ヨ" },
-                { kanji: "畭", reading: "ヨ or サ" },
+                { kanji: "畭", reading: "ヨ or シャ" },
                 { kanji: "蜍", reading: "ショ" },
                 { kanji: "餘", reading: "ヨ" }
             ],
@@ -12702,10 +12701,11 @@ const phoneticRadicalDatabase =
         derivedKanji: {
             regular: [
                 { kanji: "蔵", reading: "ゾウ" },
-                { kanji: "臓", reading: "ゾウ" },
-                { kanji: "贓", reading: "ゾウ" }
+                { kanji: "臓", reading: "ゾウ" }
             ],
-            modified: [],
+            modified: [
+                { kanji: "贓", reading: "ソウ" }
+            ],
             exception: [],
             doublereading: [
                 { kanji: "臧", reading: "ソウ" },
@@ -14337,13 +14337,12 @@ const phoneticRadicalDatabase =
                 { kanji: "務", reading: "ム" },
                 { kanji: "霧", reading: "ム" }
             ],
-            modified: [
-                { kanji: "茅", reading: "ボウ or ミョウ" }
-            ],
+            modified: [],
             exception: [
                 { kanji: "袤", reading: "ボウ" },
                 { kanji: "楙", reading: "ボウ" },
-                { kanji: "懋", reading: "ボウ" }
+                { kanji: "懋", reading: "ボウ" },
+                { kanji: "茅", reading: "ボウ or ミョウ" }
             ],
             doublereading: [
                 { kanji: "鶩", reading: "ボク or ブ" }
@@ -14407,14 +14406,14 @@ const phoneticRadicalDatabase =
                 { kanji: "紋", reading: "モン" }
             ],
             modified: [
-                { kanji: "蚊", reading: "ブン" },
-                { kanji: "紊", reading: "ビン or ブン" }
+                { kanji: "蚊", reading: "ブン" }
             ],
             exception: [
                 { kanji: "閔", reading: "ビン" },
                 { kanji: "憫", reading: "ビン" },
                 { kanji: "吝", reading: "リン" },
-                { kanji: "虔", reading: "ケン" }
+                { kanji: "虔", reading: "ケン" },
+                { kanji: "紊", reading: "ビン or ブン" }
             ],
             doublereading: [
                 { kanji: "文", reading: "ブン" }
@@ -14911,12 +14910,12 @@ const phoneticRadicalDatabase =
                 { kanji: "菽", reading: "シュク" }
             ],
             modified: [
-                { kanji: "寂", reading: "ジャク" }
+                { kanji: "寂", reading: "ジャク" },
+                { kanji: "椒", reading: "ショウ" }
             ],
             exception: [
                 { kanji: "戚", reading: "セキ" },
-                { kanji: "督", reading: "トク" },
-                { kanji: "椒", reading: "ショウ" }
+                { kanji: "督", reading: "トク" }
             ],
             doublereading: [
                 { kanji: "俶", reading: "テキ" },
@@ -15216,12 +15215,11 @@ const phoneticRadicalDatabase =
             modified: [
                 { kanji: "戴", reading: "ダイ" },
                 { kanji: "繊", reading: "セン" },
-                { kanji: "截", reading: "セツ" }
-            ],
-            exception: [
+                { kanji: "截", reading: "セツ" },
                 { kanji: "纎", reading: "セン" },
                 { kanji: "纖", reading: "セン" }
             ],
+            exception: [],
             doublereading: []
         },
         notes: {
@@ -18025,13 +18023,13 @@ const phoneticRadicalDatabase =
             modified: [
                 { kanji: "怡", reading: "イ" },
                 { kanji: "貽", reading: "イ" },
-                { kanji: "飴", reading: "イ or シ" }
+                { kanji: "飴", reading: "イ or シ" },
+                { kanji: "治", reading: "ジ or チ" },
+                { kanji: "笞", reading: "チ" }
             ],
             exception: [
                 { kanji: "始", reading: "シ" },
-                { kanji: "治", reading: "ジ or チ" },
-                { kanji: "冶", reading: "ヤ" },
-                { kanji: "笞", reading: "チ" }
+                { kanji: "冶", reading: "ヤ" }
             ],
             doublereading: [
                 { kanji: "詒", reading: "イ" }
@@ -18182,15 +18180,15 @@ const phoneticRadicalDatabase =
             regular: [
                 { kanji: "委", reading: "イ" },
                 { kanji: "萎", reading: "イ" },
-                { kanji: "痿", reading: "イ" },
+                { kanji: "痿", reading: "イ" }
             ],
             modified: [
                 { kanji: "魏", reading: "ギ" },
                 { kanji: "巍", reading: "ギ" },
+                { kanji: "矮", reading: "ワイ" }
             ],
             exception: [
-                { kanji: "倭", reading: "ワ" },
-                { kanji: "矮", reading: "ワイ" },
+                { kanji: "倭", reading: "ワ" }
             ],
             doublereading: []
         },
@@ -18355,11 +18353,12 @@ const phoneticRadicalDatabase =
                 { kanji: "井", reading: "イ" },
                 { kanji: "囲", reading: "イ" }
             ],
-            modified: [],
+            modified: [
+                { kanji: "穽", reading: "セイ" }
+            ],
             exception: [
                 { kanji: "丼", reading: "ドン" },
-                { kanji: "耕", reading: "コウ" },
-                { kanji: "穽", reading: "セイ" }
+                { kanji: "耕", reading: "コウ" }
             ],
             doublereading: []
         },
@@ -19058,12 +19057,12 @@ const phoneticRadicalDatabase =
                 { kanji: "紡", reading: "ボウ" },
                 { kanji: "旆", reading: "ハイ" },
                 { kanji: "楞", reading: "リョウ or ロウ" },
-                { kanji: "餝", reading: "コウ or シキ or ショク" }
+                { kanji: "餝", reading: "コウ or シキ or ショク" },
+                { kanji: "邊", reading: "ヘン" }
             ],
             exception: [
                 { kanji: "遊", reading: "ユウ" },
-                { kanji: "圀", reading: "コク" },
-                { kanji: "邊", reading: "ヘン" }
+                { kanji: "圀", reading: "コク" }
             ],
             doublereading: [
                 { kanji: "枋", reading: "ヘイ" }

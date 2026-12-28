@@ -38140,5 +38140,11 @@ const readings = [
         "onyomi": "エン",
         "kunyomi": "もが-く",
         "english": "writhe, struggle"
+    },
+    {
+        "kanji": "狊",
+        "onyomi": "ケキ",
+        "kunyomi": "",
+        "english": "dog peering at something"
     }
 ];
