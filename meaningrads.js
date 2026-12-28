@@ -3638,7 +3638,8 @@ const meaningRadicalDatabase = {
             "幟",
             "幢",
             "幤",
-            "幇"
+            "幇",
+            "飾"
         ]
     },
     "广": {
@@ -4518,7 +4519,6 @@ const meaningRadicalDatabase = {
             "飲",
             "飯",
             "飼",
-            "飾",
             "飽",
             "餓",
             "館",
@@ -4679,7 +4679,8 @@ const meaningRadicalDatabase = {
             "踪",
             "踏",
             "蹴",
-            "躍"
+            "躍",
+            "踠"
         ]
     },
     "門": {

@@ -38128,5 +38128,17 @@ const readings = [
         "onyomi": "キ",
         "kunyomi": "たのし-む, ひか-る, ひろ-い, よろこ-ぶ, かわ-く, あきらか, ひろ-める, ひろ-まる",
         "english": "bright"
+    },
+    {
+        "kanji": "鮲",
+        "onyomi": "",
+        "kunyomi": "こち",
+        "english": "flathead (fish)"
+    },
+    {
+        "kanji": "踠",
+        "onyomi": "エン",
+        "kunyomi": "もが-く",
+        "english": "writhe, struggle"
     }
 ];

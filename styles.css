@@ -3268,6 +3268,13 @@ html.compact-ui .dictionary-hero .button-label-mobile {
     line-height: 1 !important;
     transform: translate(30%, -30%) !important;
 }
+/* No JLPT level, no bubble. The rule above forces display: flex, which beat
+   the script's display: none, so an empty bubble stayed after the arrow button
+   moved from a kanji with a level to one without. */
+#levelBubble:empty,
+#mobile-levelBubble:empty {
+    display: none !important;
+}
 
 /* (f) ONE consistent gap between every stacked section, on both desktop and
    mobile. Each section carries the gap on its top margin and zero on its
